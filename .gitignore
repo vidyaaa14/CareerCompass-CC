@@ -1,0 +1,29 @@
+
+# Python virtual environments
+venv/
+.venv/
+backend/benv/
+backend/myenv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node dependencies
+node_modules/
+CareerCompass/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+try.ipynb

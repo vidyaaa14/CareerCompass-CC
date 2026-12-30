@@ -1,0 +1,15 @@
+pydantic[email]
+fastapi
+uvicorn
+jwt
+pymongo
+python-jose
+dotenv
+pandas
+langchain
+langgraph
+langchain_google_genai
+qdrant-client
+pyPDF2
+python-multipart
+langchain_groq
